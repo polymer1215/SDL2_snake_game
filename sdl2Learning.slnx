@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="sdl2Learning/sdl2Learning.vcxproj" Id="262bf0d8-25d9-433b-b97a-a176028b7539" />
+</Solution>
